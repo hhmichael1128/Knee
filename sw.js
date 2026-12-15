@@ -4,7 +4,7 @@
 // The page is the password-locked file, so the saved copy is locked too.
 // Icons, manifest and Chart.js: saved on install. Anything else goes straight to the
 // network (video thumbnails, fonts, checks).
-const VERSION = '2026-12-15';
+const VERSION = '2026-12-15b';
 const CORE = 'knee-core-' + VERSION;
 const PAGE = './index.html';
 const APP_FILES = ['./manifest.webmanifest', './apple-touch-icon.png', './icon-192.png',
